@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>课程HTML Log</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+        body {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+            background-color: #f7f8fa;
+        }
+        h1, h2 {
+            color: #222;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px #00000015;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #eef4ff;
+        }
+        pre {
+            background: #222;
+            color: #9cdcfe;
+            padding: 15px;
+            overflow-x: auto;
+            border-radius: 6px;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="section">
+        <h1>DIY项目开发日志</h1>
+        <p>姓名：_______ &nbsp;&nbsp; 学号：________</p>
+        <p>项目名称：________</p>
+    </div>
+
+    <div class="section">
+        <h2>一、项目概述</h2>
+        <p>在这里写你的项目是用来做什么、设计思路、预期效果。</p>
+    </div>
+
+    <div class="section">
+        <h2>二、材料清单</h2>
+        <table>
+            <tr>
+                <th>器件名称</th>
+                <th>数量</th>
+                <th>用途</th>
+            </tr>
+            <tr>
+                <td>ESP32 / STM32</td>
+                <td>1</td>
+                <td>主控板</td>
+            </tr>
+            <tr>
+                <td>传感器</td>
+                <td>1</td>
+                <td>采集信号</td>
+            </tr>
+            <tr>
+                <td>杜邦线</td>
+                <td>若干</td>
+                <td>接线</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>三、接线说明</h2>
+        <p>描述各个引脚怎么连接。</p>
+        <p>实物接线图：</p>
+        <img src="images/wiring.jpg" alt="接线图">
+    </div>
+
+    <div class="section">
+        <h2>四、核心代码</h2>
+<pre>
+// 把你的代码粘贴在这里
+void setup(){
+
+}
+void loop(){
+
+}
+</pre>
+    </div>
+
+    <div class="section">
+        <h2>五、测试过程 & 问题记录</h2>
+        <table>
+            <tr>
+                <th>现象</th>
+                <th>原因</th>
+                <th>解决办法</th>
+            </tr>
+            <tr>
+                <td>上电没有反应</td>
+                <td>接线松动</td>
+                <td>重新检查引脚接线</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>六、成果展示</h2>
+        <p>运行效果照片：</p>
+        <img src="images/result.jpg" alt="成果图">
+    </div>
+</body>
+</html>
